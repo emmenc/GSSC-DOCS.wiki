@@ -190,5 +190,5 @@ services:
 
 Sources:
 
-[documentation](https://www.zabbix.com/download)
-[documentation](https://repo.zabbix.com/zabbix/6.0/)
+Zabbix Download site [https://www.zabbix.com/download](https://www.zabbix.com/download)
+Zabbix repository[https://repo.zabbix.com/zabbix/6.0/](https://repo.zabbix.com/zabbix/6.0/)
