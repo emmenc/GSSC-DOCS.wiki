@@ -190,6 +190,6 @@ services:
 
 Sources:
 ```
-https://www.zabbix.com/download
-https://repo.zabbix.com/zabbix/6.0/
+[documentation](https://www.zabbix.com/download)
+[documentation](https://repo.zabbix.com/zabbix/6.0/)
 ```
